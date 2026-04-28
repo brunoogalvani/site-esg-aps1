@@ -1,0 +1,361 @@
+/* ============================================
+   TI Verde — Eficiência Energética em Datacenters
+   Folha de estilo principal
+   ============================================ */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis de cor — paleta sóbria, foco em sustentabilidade */
+:root {
+    --cor-primaria: #1b4332;
+    --cor-secundaria: #2d6a4f;
+    --cor-destaque: #52b788;
+    --cor-clara: #d8f3dc;
+    --cor-fundo: #f8f9fa;
+    --cor-texto: #1a1a1a;
+    --cor-texto-claro: #495057;
+    --cor-borda: #dee2e6;
+    --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Tipografia */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+}
+
+/* Cabeçalho e navegação */
+header {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    padding: 1.2rem 2rem;
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cabecalho-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo span {
+    color: var(--cor-destaque);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+    padding: 0.3rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: var(--cor-destaque);
+    border-bottom-color: var(--cor-destaque);
+}
+
+/* Seção Hero (página inicial) */
+.hero {
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+    color: #fff;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    color: var(--cor-clara);
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: var(--cor-primaria);
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.botao:hover {
+    background-color: #74c69d;
+    transform: translateY(-2px);
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.2rem;
+    border-bottom: 3px solid var(--cor-destaque);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    color: var(--cor-secundaria);
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+    color: var(--cor-secundaria);
+}
+
+p {
+    margin-bottom: 1rem;
+    color: var(--cor-texto);
+}
+
+ul, ol {
+    margin: 1rem 0 1.5rem 2rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: var(--cor-secundaria);
+    text-decoration: underline;
+}
+
+a:hover {
+    color: var(--cor-destaque);
+}
+
+/* Cards de conteúdo */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: var(--sombra);
+    border-left: 4px solid var(--cor-destaque);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--cor-primaria);
+}
+
+/* Caixas de destaque */
+.destaque {
+    background-color: var(--cor-clara);
+    border-left: 4px solid var(--cor-secundaria);
+    padding: 1.2rem 1.5rem;
+    border-radius: 4px;
+    margin: 1.5rem 0;
+}
+
+.destaque strong {
+    color: var(--cor-primaria);
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background-color: #fff;
+    box-shadow: var(--sombra);
+}
+
+th, td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+th {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: var(--cor-clara);
+}
+
+/* Formulário (página de contato) */
+form {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 6px;
+    box-shadow: var(--sombra);
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 0 3px rgba(82, 183, 136, 0.2);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button[type="submit"] {
+    background-color: var(--cor-secundaria);
+    color: #fff;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--cor-primaria);
+}
+
+/* Lista de referências */
+.referencias {
+    list-style: none;
+    margin-left: 0;
+}
+
+.referencias li {
+    background-color: #fff;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.8rem;
+    border-radius: 4px;
+    border-left: 3px solid var(--cor-destaque);
+    box-shadow: var(--sombra);
+    font-size: 0.95rem;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-clara);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+footer p {
+    color: var(--cor-clara);
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: var(--cor-destaque);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .cabecalho-conteudo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    main {
+        padding: 2rem 1rem;
+    }
+}

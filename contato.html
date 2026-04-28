@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Referências bibliográficas, fontes de pesquisa e formulário de contato do projeto TI Verde.">
+    <title>Referências e Contato — TI Verde</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="cabecalho-conteudo">
+            <a href="index.html" class="logo">TI <span>Verde</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre o Tema</a></li>
+                    <li><a href="problema.html">Problema</a></li>
+                    <li><a href="solucoes.html">Soluções</a></li>
+                    <li><a href="contato.html" class="ativo">Referências</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h1>Referências e Contato</h1>
+            <p>Esta página reúne as principais fontes utilizadas como base de pesquisa para o projeto, além de um espaço de contato para dúvidas, sugestões ou colaborações.</p>
+        </section>
+
+        <section>
+            <h2>Fontes de pesquisa</h2>
+            <p>As referências abaixo foram consultadas durante a elaboração do conteúdo do site. Recomendam-se como ponto de partida para aprofundamento no tema.</p>
+
+            <ul class="referencias">
+                <li><strong>IEA (International Energy Agency).</strong> <em>Electricity 2024 — Analysis and forecast to 2026</em>. Relatório anual sobre tendências globais do setor elétrico, incluindo capítulos dedicados ao consumo de datacenters e inteligência artificial. Disponível em: iea.org.</li>
+
+                <li><strong>Uptime Institute.</strong> <em>Global Data Center Survey</em>. Pesquisa anual com operadores de datacenters do mundo todo, contendo dados sobre PUE, práticas de eficiência e tendências de mercado. Disponível em: uptimeinstitute.com.</li>
+
+                <li><strong>The Green Grid.</strong> Consórcio que padronizou as métricas PUE, WUE e CUE. Documentação técnica sobre métricas e melhores práticas para datacenters sustentáveis. Disponível em: thegreengrid.org.</li>
+
+                <li><strong>Masanet, E. et al.</strong> "Recalibrating global data center energy-use estimates". <em>Science</em>, vol. 367, 2020. Artigo científico de referência sobre o consumo energético global de datacenters.</li>
+
+                <li><strong>ABNT NBR ISO/IEC 30134.</strong> Norma técnica brasileira sobre métricas de eficiência energética para datacenters, baseada na série ISO/IEC 30134.</li>
+
+                <li><strong>Greenpeace.</strong> <em>Clicking Clean</em>. Relatórios periódicos avaliando empresas de tecnologia com base em fontes energéticas dos seus datacenters. Disponível em: greenpeace.org.</li>
+
+                <li><strong>MURUGESAN, S.</strong> "Harnessing Green IT: Principles and Practices". <em>IT Professional</em>, IEEE, vol. 10, n. 1, 2008. Artigo seminal sobre os princípios da computação verde.</li>
+
+                <li><strong>BARROSO, L. A.; HÖLZLE, U.; RANGANATHAN, P.</strong> <em>The Datacenter as a Computer: Designing Warehouse-Scale Machines</em>. 3ª ed. Morgan &amp; Claypool, 2018. Referência técnica fundamental sobre arquitetura de datacenters em escala.</li>
+
+                <li><strong>ONU.</strong> <em>Objetivos de Desenvolvimento Sustentável (ODS)</em>. Em particular o ODS 7 (Energia limpa e acessível), ODS 9 (Indústria, inovação e infraestrutura) e ODS 13 (Ação contra a mudança global do clima). Disponível em: brasil.un.org/pt-br/sdgs.</li>
+
+                <li><strong>Pacto Global da ONU.</strong> Material sobre a integração de critérios ESG em organizações. Disponível em: pactoglobal.org.br.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Entre em contato</h2>
+            <p>Tem alguma dúvida sobre o projeto, sugestão de conteúdo ou interesse em colaborar? Use o formulário abaixo. <em>(Formulário fictício, criado apenas para fins demonstrativos da APS — os dados não são processados.)</em></p>
+
+            <form action="#" method="post" onsubmit="event.preventDefault(); alert('Formulário fictício — mensagem não enviada.');">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto">
+                    <option value="duvida">Dúvida sobre o projeto</option>
+                    <option value="sugestao">Sugestão de conteúdo</option>
+                    <option value="colaboracao">Proposta de colaboração</option>
+                    <option value="outro">Outro</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Sobre o projeto</h2>
+            <p>Este site foi desenvolvido como parte das Atividades Práticas Supervisionadas (APS) do 1º semestre do curso de Ciência da Computação. O trabalho é vinculado à disciplina de Programação Web Responsiva e foi construído utilizando exclusivamente HTML5 e CSS3, sem o uso de frameworks ou bibliotecas externas.</p>
+
+            <p>O objetivo do projeto é apresentar, de forma clara e estruturada, o tema da eficiência energética em datacenters dentro do contexto da agenda ESG, demonstrando a capacidade do grupo de pesquisar, organizar e comunicar conteúdo técnico de relevância socioambiental.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>TI Verde</strong> — Projeto APS · 1º semestre de Ciência da Computação</p>
+        <p>Site desenvolvido com HTML5 e CSS3 · 2026</p>
+    </footer>
+</body>
+</html>

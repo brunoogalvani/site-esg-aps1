@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soluções e práticas de TI Verde para reduzir o consumo energético e o impacto ambiental de datacenters.">
+    <title>Soluções — TI Verde</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="cabecalho-conteudo">
+            <a href="index.html" class="logo">TI <span>Verde</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre o Tema</a></li>
+                    <li><a href="problema.html">Problema</a></li>
+                    <li><a href="solucoes.html" class="ativo">Soluções</a></li>
+                    <li><a href="contato.html">Referências</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h1>Soluções e Boas Práticas</h1>
+            <p>Reduzir o impacto ambiental de datacenters não depende de uma única medida revolucionária, mas da combinação de várias ações em diferentes camadas — desde a engenharia do prédio até decisões cotidianas de desenvolvimento de software. Esta seção organiza as principais práticas em quatro frentes.</p>
+        </section>
+
+        <section>
+            <h2>1. Eficiência da infraestrutura física</h2>
+            <p>O primeiro grande alvo é o consumo dedicado a refrigeração e perdas elétricas — justamente o que a métrica PUE busca medir.</p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Free cooling</h3>
+                    <p>Aproveitar o ar externo frio em regiões de clima temperado para resfriar o ambiente, reduzindo drasticamente o uso de chillers mecânicos. Datacenters em países nórdicos exploram essa estratégia ao máximo.</p>
+                </div>
+                <div class="card">
+                    <h3>Resfriamento líquido</h3>
+                    <p>Líquidos têm capacidade térmica muito superior ao ar. Sistemas de resfriamento direto a líquido (liquid cooling) ou imersão permitem dissipar mais calor com menos energia.</p>
+                </div>
+                <div class="card">
+                    <h3>Contenção de corredores</h3>
+                    <p>Separar fisicamente os corredores de ar quente e frio dentro do datacenter evita mistura térmica e melhora a eficiência da refrigeração existente.</p>
+                </div>
+                <div class="card">
+                    <h3>Gestão térmica inteligente</h3>
+                    <p>Sensores e algoritmos que ajustam dinamicamente vazão de ar e temperatura conforme a carga real dos servidores, em vez de operar tudo no pico continuamente.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>2. Energia limpa</h2>
+            <p>Mesmo com toda a eficiência possível, um datacenter ainda consumirá grandes quantidades de eletricidade. A diferença ambiental está na origem dessa energia.</p>
+
+            <ul>
+                <li><strong>Acordos de compra de energia renovável (PPAs):</strong> contratos de longo prazo com geradores eólicos, solares ou hidrelétricos garantem que a operação do datacenter seja efetivamente lastreada em energia limpa.</li>
+                <li><strong>Geração local:</strong> instalação de painéis solares ou turbinas no próprio site, complementando a energia da rede.</li>
+                <li><strong>Localização estratégica:</strong> escolher regiões com matriz elétrica predominantemente renovável reduz a pegada de carbono mesmo sem PPAs específicos. O Brasil, por exemplo, é favorecido pela alta participação hidrelétrica e eólica em sua matriz.</li>
+                <li><strong>Armazenamento de energia:</strong> baterias de grande porte que permitem aproveitar geração intermitente e reduzir picos de consumo da rede.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Eficiência computacional</h2>
+            <p>A camada de software também tem papel relevante. Um servidor que processa o dobro de cargas com a mesma energia é, na prática, duas vezes mais eficiente.</p>
+
+            <h3>Virtualização e contêineres</h3>
+            <p>Em vez de dedicar servidores físicos para cada aplicação, técnicas de virtualização e contêineres permitem consolidar várias cargas em um mesmo hardware, aumentando significativamente a taxa de utilização dos equipamentos.</p>
+
+            <h3>Orquestração e auto-scaling</h3>
+            <p>Plataformas de orquestração ajustam automaticamente a quantidade de recursos alocados conforme a demanda real, ligando capacidade adicional em horários de pico e desligando-a em períodos ociosos.</p>
+
+            <h3>Hardware especializado</h3>
+            <p>Processadores otimizados para cargas específicas — como ARM para serviços web ou GPUs e TPUs para IA — entregam mais desempenho por watt do que CPUs genéricas em muitas situações.</p>
+
+            <h3>Otimização de software</h3>
+            <p>Código bem escrito, algoritmos eficientes, escolha adequada de estruturas de dados, uso consciente de cache e bancos de dados — tudo isso reduz ciclos de CPU desperdiçados. A computação verde começa na disciplina técnica de quem escreve o código.</p>
+        </section>
+
+        <section>
+            <h2>4. Ciclo de vida e governança</h2>
+
+            <h3>Prolongar a vida útil do hardware</h3>
+            <p>Práticas como manutenção preventiva, atualização modular de componentes (em vez de troca completa) e mercado de equipamentos recondicionados reduzem a frequência de descarte e a demanda por novos equipamentos.</p>
+
+            <h3>Gestão responsável de e-waste</h3>
+            <p>Quando o descarte é inevitável, encaminhamento a recicladores certificados garante que metais e componentes sejam recuperados em vez de irem para aterros. Programas de logística reversa começam a ganhar tração no setor.</p>
+
+            <h3>Transparência e relatórios</h3>
+            <p>Empresas que operam datacenters publicam relatórios de sustentabilidade com métricas como PUE, WUE (Water Usage Effectiveness) e CUE (Carbon Usage Effectiveness). Padronização e auditoria desses indicadores permitem comparação entre operadores e responsabilização.</p>
+
+            <h3>Metas verificáveis</h3>
+            <p>Compromissos públicos de neutralidade de carbono ou de zero emissões líquidas só fazem diferença quando são acompanhados de planos concretos, prazos definidos e auditoria independente.</p>
+        </section>
+
+        <section>
+            <h2>Recomendações para profissionais de TI</h2>
+            <p>Mesmo quem não trabalha diretamente operando datacenters pode contribuir através das decisões diárias de desenvolvimento e arquitetura:</p>
+
+            <ol>
+                <li>Considere o custo computacional das soluções, não apenas o custo financeiro.</li>
+                <li>Prefira provedores e regiões de nuvem com matriz energética mais limpa.</li>
+                <li>Otimize código e consultas a banco de dados antes de escalar horizontalmente.</li>
+                <li>Desligue ambientes de desenvolvimento e teste fora do horário de uso.</li>
+                <li>Monitore métricas de utilização real e ajuste o dimensionamento dos recursos.</li>
+                <li>Promova essa discussão dentro da equipe técnica e da organização.</li>
+            </ol>
+
+            <div class="destaque">
+                <p><strong>Em síntese:</strong> a TI Verde não é um conceito abstrato nem uma campanha de marketing. É um conjunto concreto de práticas técnicas, decisões de engenharia e políticas organizacionais que, quando combinadas, podem reduzir significativamente o impacto ambiental do setor sem sacrificar capacidade de inovação.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>TI Verde</strong> — Projeto APS · 1º semestre de Ciência da Computação</p>
+        <p>Site desenvolvido com HTML5 e CSS3 · 2026</p>
+    </footer>
+</body>
+</html>
