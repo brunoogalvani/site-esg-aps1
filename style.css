@@ -1,16 +1,9 @@
-/* ============================================
-   TI Verde — Eficiência Energética em Datacenters
-   Folha de estilo principal
-   ============================================ */
-
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Variáveis de cor — paleta sóbria, foco em sustentabilidade */
 :root {
     --cor-primaria: #1b4332;
     --cor-secundaria: #2d6a4f;
@@ -23,7 +16,6 @@
     --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-/* Tipografia */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.7;
@@ -31,7 +23,6 @@ body {
     background-color: var(--cor-fundo);
 }
 
-/* Cabeçalho e navegação */
 header {
     background-color: var(--cor-primaria);
     color: #fff;
@@ -87,7 +78,6 @@ nav a.ativo {
     border-bottom-color: var(--cor-destaque);
 }
 
-/* Seção Hero (página inicial) */
 .hero {
     background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
     color: #fff;
@@ -124,10 +114,10 @@ nav a.ativo {
 
 .botao:hover {
     background-color: #74c69d;
+    color: var(--cor-texto);
     transform: translateY(-2px);
 }
 
-/* Conteúdo principal */
 main {
     max-width: 1100px;
     margin: 0 auto;
@@ -186,7 +176,6 @@ a:hover {
     color: var(--cor-destaque);
 }
 
-/* Cards de conteúdo */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -207,7 +196,6 @@ a:hover {
     color: var(--cor-primaria);
 }
 
-/* Caixas de destaque */
 .destaque {
     background-color: var(--cor-clara);
     border-left: 4px solid var(--cor-secundaria);
@@ -220,7 +208,6 @@ a:hover {
     color: var(--cor-primaria);
 }
 
-/* Tabela */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -245,7 +232,6 @@ tr:hover {
     background-color: var(--cor-clara);
 }
 
-/* Formulário (página de contato) */
 form {
     background-color: #fff;
     padding: 2rem;
@@ -298,7 +284,6 @@ button[type="submit"]:hover {
     background-color: var(--cor-primaria);
 }
 
-/* Lista de referências */
 .referencias {
     list-style: none;
     margin-left: 0;
@@ -314,7 +299,6 @@ button[type="submit"]:hover {
     font-size: 0.95rem;
 }
 
-/* Rodapé */
 footer {
     background-color: var(--cor-primaria);
     color: var(--cor-clara);
@@ -332,7 +316,6 @@ footer a {
     color: var(--cor-destaque);
 }
 
-/* Responsividade */
 @media (max-width: 768px) {
     .cabecalho-conteudo {
         flex-direction: column;
